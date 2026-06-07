@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohammad Affan — Portfolio</title>
+  <meta name="description" content="Mohammad Affan — Aspiring Data Scientist & Analyst, B.Tech Final Year Student" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══════════════ NAVBAR ═══════════════ -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">MA.</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certs</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button id="theme-toggle" aria-label="Toggle dark mode">
+          <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </button>
+        <button id="menu-toggle" aria-label="Toggle menu">
+          <svg class="icon-menu" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <svg class="icon-close" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certifications">Certs</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ═══════════════ HERO ═══════════════ -->
+  <section id="hero">
+    <div class="hero-blob hero-blob-1"></div>
+    <div class="hero-blob hero-blob-2"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Open to Opportunities
+      </div>
+      <h1 class="hero-name fade-up" style="animation-delay:0.1s">Mohammad <span class="gradient-text">Affan</span></h1>
+      <div class="hero-role fade-up" style="animation-delay:0.2s">
+        Aspiring <span class="gradient-text"><span id="typewriter"></span><span class="cursor">|</span></span>
+      </div>
+      <p class="hero-desc fade-up" style="animation-delay:0.3s">
+        Final year B.Tech student with a passion for turning raw data into meaningful insights.
+        I build dashboards, analyze trends, and write clean code.
+      </p>
+      <div class="hero-cta fade-up" style="animation-delay:0.4s">
+        <button class="btn-primary" onclick="scrollTo('#projects')">View My Work</button>
+        <a href="resume.pdf" download="Mohammad_Affan_Resume.pdf" class="btn-outline-primary">
+          <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download CV
+        </a>
+        <a href="mailto:mohammadaffan06april2004@gmail.com" class="btn-ghost">Get In Touch</a>
+      </div>
+      <div class="hero-socials fade-up" style="animation-delay:0.5s">
+        <a href="https://github.com/Affan-codes-DS" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/mohammad-affan-68b494327" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="mailto:mohammadaffan06april2004@gmail.com" aria-label="Email">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a>
+      </div>
+    </div>
+    <button class="scroll-down" onclick="scrollTo('#about')" aria-label="Scroll down">
+      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+    </button>
+  </section>
+
+  <!-- ═══════════════ ABOUT ═══════════════ -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">About Me</p>
+        <h2>Turning Data into <span class="gradient-text">Decisions</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>Hi, I'm <strong>Mohammad Affan</strong> — a final-year B.Tech student in Computer Science &amp; Engineering at Shri Ramswaroop Memorial College of Engineering &amp; Management, Lucknow, with a CGPA of 7.48.</p>
+          <p>I'm passionate about data science and analytics: building dashboards that surface hidden trends, writing efficient queries, and applying statistical thinking to real-world problems. I've worked on projects spanning air quality monitoring and personal finance tracking.</p>
+          <p>Outside of data work, I dabble in front-end development — HTML, CSS, and JavaScript are tools I use to make data stories more visual and accessible.</p>
+          <div class="about-buttons">
+            <a href="mailto:mohammadaffan06april2004@gmail.com" class="btn-primary">Contact Me</a>
+            <a href="https://www.linkedin.com/in/mohammad-affan-68b494327" target="_blank" rel="noopener" class="btn-ghost">LinkedIn Profile</a>
+          </div>
+        </div>
+        <div class="about-cards reveal">
+          <div class="about-card">
+            <div class="about-card-icon">🎓</div>
+            <div>
+              <p class="card-title">Education</p>
+              <p class="card-sub">B.Tech CSE — Final Year</p>
+            </div>
+          </div>
+          <div class="about-card">
+            <div class="about-card-icon">🎯</div>
+            <div>
+              <p class="card-title">Focus</p>
+              <p class="card-sub">Data Science &amp; Analytics</p>
+            </div>
+          </div>
+          <div class="about-card">
+            <div class="about-card-icon">💻</div>
+            <div>
+              <p class="card-title">Stack</p>
+              <p class="card-sub">Python · R · SQL · Web</p>
+            </div>
+          </div>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-value gradient-text">2+</span>
+              <span class="stat-label">Projects Built</span>
+            </div>
+            <div class="stat">
+              <span class="stat-value gradient-text">5+</span>
+              <span class="stat-label">Technologies</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ SKILLS ═══════════════ -->
+  <section id="skills" class="section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Toolkit</p>
+        <h2>Skills &amp; <span class="gradient-text">Technologies</span></h2>
+        <p class="section-desc">The tools I reach for when solving data problems and building things.</p>
+      </div>
+      <div class="skill-filters reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="Languages">Languages</button>
+        <button class="filter-btn" data-filter="Frontend">Frontend</button>
+        <button class="filter-btn" data-filter="Data Science">Data Science</button>
+      </div>
+      <div class="skills-grid reveal" id="skills-grid">
+        <div class="skill-card" data-category="Languages">
+          <div class="skill-header"><span class="skill-name">Python</span><span class="skill-pct">85%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          <span class="skill-cat">Languages</span>
+        </div>
+        <div class="skill-card" data-category="Languages">
+          <div class="skill-header"><span class="skill-name">R</span><span class="skill-pct">72%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="72"></div></div>
+          <span class="skill-cat">Languages</span>
+        </div>
+        <div class="skill-card" data-category="Languages">
+          <div class="skill-header"><span class="skill-name">SQL</span><span class="skill-pct">80%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          <span class="skill-cat">Languages</span>
+        </div>
+        <div class="skill-card" data-category="Languages">
+          <div class="skill-header"><span class="skill-name">Java (Basic)</span><span class="skill-pct">50%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="50"></div></div>
+          <span class="skill-cat">Languages</span>
+        </div>
+        <div class="skill-card" data-category="Languages">
+          <div class="skill-header"><span class="skill-name">C / C++</span><span class="skill-pct">55%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="55"></div></div>
+          <span class="skill-cat">Languages</span>
+        </div>
+        <div class="skill-card" data-category="Frontend">
+          <div class="skill-header"><span class="skill-name">HTML / CSS / JS</span><span class="skill-pct">78%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+          <span class="skill-cat">Frontend</span>
+        </div>
+        <div class="skill-card" data-category="Data Science">
+          <div class="skill-header"><span class="skill-name">Data Analysis</span><span class="skill-pct">82%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+          <span class="skill-cat">Data Science</span>
+        </div>
+        <div class="skill-card" data-category="Data Science">
+          <div class="skill-header"><span class="skill-name">Data Visualization</span><span class="skill-pct">78%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+          <span class="skill-cat">Data Science</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ PROJECTS ═══════════════ -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Portfolio</p>
+        <h2>Featured <span class="gradient-text">Projects</span></h2>
+        <p class="section-desc">A selection of projects where I applied data science and web skills to solve real problems.</p>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card reveal">
+          <div class="project-banner banner-green">
+            <div class="banner-rings"></div>
+            <div class="project-icon">🌿</div>
+          </div>
+          <div class="project-body">
+            <h3>PristineAir Analytics</h3>
+            <p class="project-sub">Smart Air Quality Dashboard</p>
+            <p class="project-desc">A responsive air-quality dashboard showing real-time AQI, 24-hour trends and health insights with theme customization and PWA support.</p>
+            <div class="project-tags">
+              <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span class="tag">APIs</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Affan-codes-DS" target="_blank" rel="noopener" class="btn-sm">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                Code
+              </a>
+              <a href="https://github.com/Affan-codes-DS" target="_blank" rel="noopener" class="btn-sm-outline">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                View Project
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal" style="transition-delay:0.1s">
+          <div class="project-banner banner-purple">
+            <div class="banner-rings"></div>
+            <div class="project-icon">💸</div>
+          </div>
+          <div class="project-body">
+            <h3>ExpenseTracker</h3>
+            <p class="project-sub">Simple Expenses Tracking Web App</p>
+            <p class="project-desc">A web-based expense tracker to manage and analyze daily spending, featuring a responsive UI and local storage-based data persistence.</p>
+            <div class="project-tags">
+              <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span class="tag">Local Storage</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Affan-codes-DS" target="_blank" rel="noopener" class="btn-sm">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                Code
+              </a>
+              <a href="https://github.com/Affan-codes-DS" target="_blank" rel="noopener" class="btn-sm-outline">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                View Project
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ CERTIFICATIONS ═══════════════ -->
+  <section id="certifications" class="section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Credentials</p>
+        <h2>Certifications &amp; <span class="gradient-text">Achievements</span></h2>
+        <p class="section-desc">Courses and industry simulations that have sharpened my data science toolkit.</p>
+      </div>
+      <div class="certs-grid">
+        <div class="cert-card reveal">
+          <div class="cert-banner banner-green">
+            <div class="cert-badge-ring"></div>
+            <div class="cert-badge">DA</div>
+          </div>
+          <div class="cert-body">
+            <span class="cert-tag">Data Analytics</span>
+            <h3>Data Analytics Job Simulation</h3>
+            <p>Deloitte Australia (via Forage)</p>
+            <div class="cert-footer">
+              <span class="cert-verified">✓ Verified</span>
+            </div>
+          </div>
+        </div>
+        <div class="cert-card reveal" style="transition-delay:0.08s">
+          <div class="cert-banner banner-blue">
+            <div class="cert-badge-ring"></div>
+            <div class="cert-badge">R</div>
+          </div>
+          <div class="cert-body">
+            <span class="cert-tag">Data Science</span>
+            <h3>R for Data Science</h3>
+            <p>IBM Skills Network</p>
+            <div class="cert-footer">
+              <span class="cert-verified">✓ Verified</span>
+            </div>
+          </div>
+        </div>
+        <div class="cert-card reveal" style="transition-delay:0.16s">
+          <div class="cert-banner banner-purple">
+            <div class="cert-badge-ring"></div>
+            <div class="cert-badge">Py</div>
+          </div>
+          <div class="cert-body">
+            <span class="cert-tag">Data Science</span>
+            <h3>Python for Data Science</h3>
+            <p>IBM Skills Network</p>
+            <div class="cert-footer">
+              <span class="cert-verified">✓ Verified</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hobbies reveal">
+        <h3>Hobbies &amp; <span class="gradient-text">Interests</span></h3>
+        <div class="hobbies-list">
+          <span class="hobby-tag">💻 Coding</span>
+          <span class="hobby-tag">🧩 Problem Solving</span>
+          <span class="hobby-tag">✈️ Travelling</span>
+          <span class="hobby-tag">🎨 Designing</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ CONTACT ═══════════════ -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Get In Touch</p>
+        <h2>Let's <span class="gradient-text">Connect</span></h2>
+        <p class="section-desc">I'm actively looking for opportunities. Whether it's a project, internship, or just a chat about data — my inbox is open.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-links reveal">
+          <a href="mailto:mohammadaffan06april2004@gmail.com" class="contact-link">
+            <div class="contact-icon" style="color:#f43f5e">📧</div>
+            <div>
+              <p class="contact-label">Email</p>
+              <p class="contact-value">mohammadaffan06april2004@gmail.com</p>
+            </div>
+          </a>
+          <a href="https://www.linkedin.com/in/mohammad-affan-68b494327" target="_blank" rel="noopener" class="contact-link">
+            <div class="contact-icon" style="color:#3b82f6">💼</div>
+            <div>
+              <p class="contact-label">LinkedIn</p>
+              <p class="contact-value">mohammad-affan-68b494327</p>
+            </div>
+          </a>
+          <a href="https://github.com/Affan-codes-DS" target="_blank" rel="noopener" class="contact-link">
+            <div class="contact-icon" style="color:#a855f7">🐙</div>
+            <div>
+              <p class="contact-label">GitHub</p>
+              <p class="contact-value">Affan-codes-DS</p>
+            </div>
+          </a>
+        </div>
+        <form class="contact-form reveal" id="contact-form">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Hi Mohammad, I'd like to..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary btn-full" id="submit-btn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer>
+    <div class="footer-inner">
+      <p>Built with ❤️ by <span class="gradient-text">Mohammad Affan</span> &copy; <span id="year"></span></p>
+      <div class="footer-socials">
+        <a href="https://github.com/Affan-codes-DS" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/mohammad-affan-68b494327" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="mailto:mohammadaffan06april2004@gmail.com" aria-label="Email">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
